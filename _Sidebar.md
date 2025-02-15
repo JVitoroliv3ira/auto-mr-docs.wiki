@@ -1,0 +1,1 @@
+[Como utilizar?](https://github.com/JVitoroliv3ira/auto-mr-docs/wiki/Como-Utilizar)
